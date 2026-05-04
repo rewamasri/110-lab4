@@ -1,0 +1,136 @@
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: 'Segoe UI', sans-serif;
+  background: #1a1a2e;
+  color: white;
+  min-height: 100vh;
+}
+
+nav {
+  padding: 1rem 2rem;
+  background: #16213e;
+  border-bottom: 2px solid #0f3460;
+}
+
+nav a {
+  color: red;
+  text-decoration: none;
+  font-weight: bold;
+  margin-right: 1rem;
+  font-size: 1rem;
+}
+
+nav a:hover {
+  text-decoration: underline;
+}
+
+.game {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  padding: 2rem;
+  gap: 1.5rem;
+}
+
+.game h1 {
+  font-size: 2.5rem;
+  color: red;
+  letter-spacing: 0.05em;
+}
+
+.scoreboard {
+  display: flex;
+  gap: 2rem;
+  background: #16213e;
+  padding: 0.75rem 2rem;
+  border-radius: 8px;
+  font-size: 1.1rem;
+  font-weight: bold;
+}
+
+.scoreboard span:first-child { color: yellow; }
+.scoreboard span:last-child  { color: cyan; }
+
+.status {
+  font-size: 1.1rem;
+  margin-bottom: 0.5rem;
+  color: whitesmoke;
+  text-align: center;
+}
+
+.board-row {
+  display: flex;
+}
+
+.square {
+  width: 90px;
+  height: 90px;
+  background: #16213e;
+  border: 2px solid #0f3460;
+  color: white;
+  font-size: 2.2rem;
+  font-weight: bold;
+  cursor: pointer;
+  transition: background 0.2s;
+}
+
+.square:hover {
+  background: #0f3460;
+}
+
+.square:nth-child(1), .square:nth-child(2) { border-right: 2px solid red; }
+.board-row:nth-child(1) .square,
+.board-row:nth-child(2) .square { border-bottom: 2px solid red; }
+
+.square[data-value="X"] { color: yellow; }
+.square[data-value="O"] { color: cyan; }
+
+.new-game-btn {
+  padding: 0.65rem 2rem;
+  background: red;
+  color: white;
+  border: none;
+  border-radius: 6px;
+  font-size: 1rem;
+  font-weight: bold;
+  cursor: pointer;
+  transition: background 0.2s;
+}
+
+.new-game-btn:hover {
+  background: red;
+}
+
+.about {
+  max-width: 600px;
+  margin: 3rem auto;
+  padding: 2rem;
+  background: #16213e;
+  border-radius: 10px;
+}
+
+.about h1 {
+  font-size: 2rem;
+  color: red;
+  margin-bottom: 1rem;
+}
+
+.about h2 {
+  font-size: 1.2rem;
+  color: cyan;
+  margin: 1.5rem 0 0.5rem;
+}
+
+.about p, .about li {
+  color: whitesmoke;
+  line-height: 1.7;
+}
+
+.about ul {
+  padding-left: 1.5rem;
+}

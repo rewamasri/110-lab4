@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>NYT Most Popular</title>
+  <link rel="stylesheet" href="index.css" />
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;700;900&family=Source+Serif+4:ital,wght@0,300;0,400;0,600;1,300&display=swap" rel="stylesheet" />
+</head>
+<body>
+  <header>
+    <div class="masthead">
+      <div class="masthead-top">
+        <span class="date" id="today-date"></span>
+        <span class="brand">The New York Times</span>
+        <span class="tagline">Most Popular</span>
+      </div>
+      <h1 class="headline-title">What the World<br/><em>Is Reading</em></h1>
+    </div>
+  </header>
+
+  <main>
+    <aside class="filter-panel">
+      <div class="filter-card">
+        <h2 class="filter-title">Filter</h2>
+
+        <div class="filter-group">
+          <p class="filter-label">Sort By:</p>
+          <label class="radio-option">
+            <input type="radio" name="sort" value="viewed" /> Most Viewed
+          </label>
+          <label class="radio-option">
+            <input type="radio" name="sort" value="shared" checked /> Most Shared
+          </label>
+          <label class="radio-option">
+            <input type="radio" name="sort" value="emailed" /> Most Emailed
+          </label>
+        </div>
+
+        <div class="filter-group">
+          <p class="filter-label">Time Frame:</p>
+          <label class="radio-option">
+            <input type="radio" name="time" value="1" /> Day
+          </label>
+          <label class="radio-option">
+            <input type="radio" name="time" value="7" /> Week
+          </label>
+          <label class="radio-option">
+            <input type="radio" name="time" value="30" checked /> Month
+          </label>
+        </div>
+
+        <button id="apply-btn">Apply Filters</button>
+      </div>
+    </aside>
+
+    <section class="articles-section">
+      <div id="loading" class="loading-state">
+        <div class="spinner"></div>
+        <p>Fetching top stories…</p>
+      </div>
+      <div id="error-msg" class="error-state hidden"></div>
+      <ol id="article-list" class="article-list hidden"></ol>
+    </section>
+  </main>
+
+  <script src="index.js"></script>
+</body>
+</html>
